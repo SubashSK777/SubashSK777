@@ -15,7 +15,7 @@
 </p>
 
 
-- 🏢 **Company**: GenPlus Innovations Pvt Ltd (AI/ML Developer)
+- 🏢 **Profession**: Aspiring Data Analyst
 - 🏫 **University**: VSB College of Engineering Technical Campus (Anna University Affiliate)
 - 🎓 **Degree**: B.Tech in Artificial Intelligence and Data Science
 - ⚙️ **Top Tech Stacks**: Python, SQL
