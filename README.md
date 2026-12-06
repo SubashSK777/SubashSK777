@@ -1,77 +1,81 @@
 ![Subash Kumar K — Data Analyst Banner](Assets/Gitanner.png)
 
-# Subash Kumar K
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Josefin+Sans&weight=700&size=30&pause=1000&color=DC143C&center=true&vCenter=true&width=780&lines=Aspiring+Data+Analyst;SQL+%C2%B7+Python+%C2%B7+Excel+%C2%B7+Power+BI+%C2%B7+Tableau;Turning+Raw+Data+into+Business+Decisions;EDA+%C2%B7+Dashboards+%C2%B7+Business+Intelligence" alt="Data Analyst Typing SVG" />
+</p>
 
-**Aspiring Data Analyst | Business Intelligence | SQL | Python | Data Visualization**
-
-I turn raw operational and customer data into clear, actionable business insights. My focus is on data cleaning, exploratory data analysis, SQL querying, and executive dashboard design to solve real-world revenue, retention, and pricing problems.
-
----
-
-## Featured Data Analytics Projects
-
-### 1. Business Intelligence & SQL — [End-to-End Sales Dashboard and SQL Analysis](https://github.com/SubashSK777/End-to-End-Sales-Dashboard-and-SQL-Analysis)
-
-`SQL (SQLite)` · `Python` · `Pandas` · `Streamlit` · `Plotly`
-
-- **Business Problem:** Retail stakeholders lacked visibility into regional profit margins, seasonal demand swings, and margin loss caused by heavy discounting across **9,994 US retail orders**.
-- **Analytical Process:** Built an automated CSV-to-SQLite data pipeline, wrote SQL window-function queries (`RANK`, `PARTITION BY`, `SUM OVER`) to benchmark categories and regions, and created an interactive Streamlit + Plotly KPI dashboard.
-- **Key Findings:** Technology delivered the strongest margin (**17.4%**) while Tables generated negative profit; the West region led revenue while Central underperformed in profitability; sales peaked in Q4 and dipped during July–August.
-- **Business Recommendation:** Capping product discounts at **20%** is projected to improve overall profit by **15.2%** by eliminating high-discount loss zones.
-
-### 2. Business Analytics — [Customer Churn & Retention Analysis](https://github.com/SubashSK777/Customer-Churn-Prediction)
-
-`Python` · `Pandas` · `Seaborn` · `Matplotlib` · `EDA`
-
-- **Business Problem:** High customer attrition in subscription telecom services erodes recurring revenue and increases acquisition overhead.
-- **Analytical Process:** Audited and cleaned **7,043 customer profiles** (identifier removal, type standardization, and missing `TotalCharges` handling) and analyzed churn segments across contract types, tenure cohorts, and monthly billing tiers.
-- **Key Findings:** Month-to-month contracts carried the highest churn rate (**~42%**), customers with **under 12 months of tenure** represented the highest-risk segment, and elevated monthly charges strongly aligned with customer departure.
-- **Business Recommendation:** Prioritize early-lifecycle onboarding programs and targeted annual-contract upgrade incentives for high-charge, month-to-month subscribers within their first year.
-
-### 3. Data Analysis & EDA — [Residential Market & Pricing Analysis](https://github.com/SubashSK777/House-Price-Prediction)
-
-`Python` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn`
-
-- **Business Problem:** Understanding which structural, spatial, and quality attributes explain residential property price variation across **1,460 sales records** and **79 features**.
-- **Analytical Process:** Performed systematic missing-value imputation, distribution and skewness diagnostics, correlation analysis, and derived business metrics (`TotalSF`, `HouseAge`, `TotalBaths`) to isolate primary value drivers.
-- **Key Findings:** Quantified how total living area, property age, and bathroom count account for major price tiers across neighborhoods, creating a structured baseline for property valuation benchmarking.
-
----
-
-## Technical Skills
-
-| Category | Skills & Tools |
-| :--- | :--- |
-| **Core Analytics** | SQL, Python (Pandas, NumPy), Microsoft Excel, Statistics |
-| **Business Intelligence** | Power BI, Tableau, Streamlit, Plotly, KPI Reporting |
-| **Data Workflows** | Data Cleaning, Exploratory Data Analysis (EDA), SQL Window Functions, Data Storytelling |
-| **Databases** | MySQL, PostgreSQL, SQLite |
-
----
-
-## Currently Learning
-
-- **Advanced SQL:** Query optimization, multi-step CTEs, and analytical window functions
-- **Business Intelligence:** Executive dashboard design and KPI modeling in Power BI and Tableau
-- **Applied Statistics:** Hypothesis testing, cohort analysis, and business experimentation
-
----
-
-## Education
-
-- **B.Tech** — VSB College of Engineering Technical Campus (Anna University Affiliate)
-
----
-
-## GitHub Activity
-
-<p align="left">
-  <img src="https://github-readme-stats-one-sigma-92.vercel.app/api?username=SubashSK777&show_icons=true&bg_color=0d1117&title_color=f0f6fc&text_color=c9d1d9&icon_color=c9d1d9&border_color=30363d" alt="SubashSK777 GitHub Stats" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Aspiring_Data_Analyst-SQL_%7C_Python_%7C_BI_%7C_Data_Visualization-DC143C?style=for-the-badge" alt="Aspiring Data Analyst" />
 </p>
 
 ---
 
-## Contact
+- 🎯 **Focus:** Turning raw datasets into actionable business insights through SQL, EDA, and executive dashboards
+- 📊 **Core Workflows:** Data Cleaning · Exploratory Data Analysis · SQL Window Functions · KPI Reporting
+- 🎓 **Education:** B.Tech — VSB College of Engineering Technical Campus (Anna University Affiliate)
+- 📚 **Currently Learning:** Advanced SQL, Business Intelligence (Power BI & Tableau), Applied Statistics
+- 📌 **Featured Work:** See my **Pinned Repositories** below for end-to-end SQL sales dashboards, customer churn insights, and market pricing EDA
 
-- **Portfolio:** [subashkumar.vercel.app](https://subashkumar.vercel.app/)
-- **LinkedIn:** [linkedin.com/in/subashsk777](https://www.linkedin.com/in/subashsk777/)
+---
+
+## 🛠️ Data Analytics Stack
+
+<div align="center">
+
+**Core & Databases**
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=sqlite&logoColor=DC143C)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=003B57)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-0D1117?style=for-the-badge)
+
+**Data Analysis & Statistics**
+
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![Statistics](https://img.shields.io/badge/Statistics_%26_EDA-DC143C?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=F37626)
+
+**BI & Visualization**
+
+![Power BI](https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-0D1117?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-0D1117?style=for-the-badge&logo=plotly&logoColor=3F4F75)
+![Streamlit](https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+
+</div>
+
+---
+
+## 📊 GitHub Analytics & Activity
+
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com?user=SubashSK777&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=DC143C&currStreakLabel=DC143C&sideNums=E6EDF3&currStreakNum=FFFFFF" alt="GitHub Streak" />
+  <img src="https://github-readme-stats-one-sigma-92.vercel.app/api?username=SubashSK777&show_icons=true&hide_border=true&bg_color=0d1117&title_color=DC143C&icon_color=DC143C&text_color=e6edf3" alt="Subash's GitHub Stats" />
+  <img src="https://github-readme-stats-one-sigma-92.vercel.app/api/top-langs/?username=SubashSK777&layout=compact&hide_border=true&bg_color=0d1117&title_color=DC143C&text_color=e6edf3" alt="Top Languages" />
+
+</div>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph-sable-rho.vercel.app/graph?username=SubashSK777&bg_color=0d1117&color=e6edf3&line=DC143C&point=ffffff&area=true&hide_border=true" alt="Subash's GitHub Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/SubashSK777/SubashSK777/blob/output/github-snake-dark.svg" alt="Contribution Snake" />
+</p>
+
+---
+
+## 🌐 Connect
+
+<p align="center">
+  <a href="https://subashkumar.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-subashkumar.vercel.app-DC143C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/subashsk777/">
+    <img src="https://img.shields.io/badge/LinkedIn-Subash_Kumar_K-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
