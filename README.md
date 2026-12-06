@@ -10,35 +10,23 @@
 
 ---
 
-<img align="right" src="Assets/bi-dashboard.gif" width="410" alt="Executive BI Analytics Preview" />
+<img align="right" src="Assets/cat-analyst.gif" width="270" alt="Cat furiously cleaning CSVs and writing SQL queries" />
 
-### About Me
+### 👋 Hi, I'm Subash Kumar K
 
-- 🎯 **Role:** Aspiring Data Analyst turning raw data into clear business decisions
-- 📊 **Workflow:** SQL Querying · Data Cleaning · Exploratory Data Analysis · KPI Dashboards
+- 🎯 **Role:** Aspiring Data Analyst turning messy datasets into clear business decisions
+- 📊 **Daily Grind:** Cleaning CSVs, writing SQL window functions, and building KPI dashboards
 - 🎓 **Education:** B.Tech — VSB College of Engineering Technical Campus (Anna University)
-- 📚 **Sharpening:** Advanced SQL · Power BI & Tableau · Applied Statistics
-- 📌 **Projects:** Explore my **Pinned Repositories** below for SQL sales dashboards, churn analysis & pricing EDA
+- 📚 **Currently Sharpening:** Advanced SQL · Power BI & Tableau · Applied Statistics
+- 📌 **Featured Work:** Check out my **Pinned Repositories** below for SQL sales dashboards, customer churn insights & pricing EDA
 
 <br clear="both" />
 
 ---
 
-## 🔄 Analytics Workflow & Visual Insights
+<img align="right" src="Assets/analyst-monitors.gif" width="320" alt="Analyst working across SQL and analytics dashboards" />
 
-<p align="center">
-  <img src="Assets/analytics-pipeline.gif" width="760" alt="SQL & Excel -> Python & Pandas -> Power BI & Tableau Pipeline" />
-</p>
-
-<p align="center">
-  <img src="Assets/pandas-eda.gif" width="460" alt="Pandas & EDA Cohort Insights" />
-</p>
-
----
-
-## 🛠️ Data Analytics Stack
-
-<div align="center">
+### 🛠️ Data Analytics Toolkit
 
 **Core & Databases**
 
@@ -63,9 +51,13 @@
 ![Plotly](https://img.shields.io/badge/Plotly-0D1117?style=for-the-badge&logo=plotly&logoColor=3F4F75)
 ![Streamlit](https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
 
-</div>
+<br clear="both" />
 
 ---
+
+<p align="center">
+  <img src="Assets/data-chart-wave.gif" width="480" alt="Animated Data Visualization Wave" />
+</p>
 
 ## 📊 GitHub Analytics & Activity
 
