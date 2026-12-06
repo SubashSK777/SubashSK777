@@ -10,11 +10,29 @@
 
 ---
 
-- 🎯 **Focus:** Turning raw datasets into actionable business insights through SQL, EDA, and executive dashboards
-- 📊 **Core Workflows:** Data Cleaning · Exploratory Data Analysis · SQL Window Functions · KPI Reporting
-- 🎓 **Education:** B.Tech — VSB College of Engineering Technical Campus (Anna University Affiliate)
-- 📚 **Currently Learning:** Advanced SQL, Business Intelligence (Power BI & Tableau), Applied Statistics
-- 📌 **Featured Work:** See my **Pinned Repositories** below for end-to-end SQL sales dashboards, customer churn insights, and market pricing EDA
+<img align="right" src="Assets/bi-dashboard.gif" width="410" alt="Executive BI Analytics Preview" />
+
+### About Me
+
+- 🎯 **Role:** Aspiring Data Analyst turning raw data into clear business decisions
+- 📊 **Workflow:** SQL Querying · Data Cleaning · Exploratory Data Analysis · KPI Dashboards
+- 🎓 **Education:** B.Tech — VSB College of Engineering Technical Campus (Anna University)
+- 📚 **Sharpening:** Advanced SQL · Power BI & Tableau · Applied Statistics
+- 📌 **Projects:** Explore my **Pinned Repositories** below for SQL sales dashboards, churn analysis & pricing EDA
+
+<br clear="both" />
+
+---
+
+## 🔄 Analytics Workflow & Visual Insights
+
+<p align="center">
+  <img src="Assets/analytics-pipeline.gif" width="760" alt="SQL & Excel -> Python & Pandas -> Power BI & Tableau Pipeline" />
+</p>
+
+<p align="center">
+  <img src="Assets/pandas-eda.gif" width="460" alt="Pandas & EDA Cohort Insights" />
+</p>
 
 ---
 
@@ -64,7 +82,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/SubashSK777/SubashSK777/blob/output/github-snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/SubashSK777/SubashSK777/output/github-snake-dark.svg" alt="Contribution Snake" />
 </p>
 
 ---
