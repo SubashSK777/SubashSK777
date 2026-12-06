@@ -55,10 +55,6 @@
 
 ---
 
-<p align="center">
-  <img src="Assets/data-chart-wave.gif" width="480" alt="Animated Data Visualization Wave" />
-</p>
-
 ## 📊 GitHub Analytics & Activity
 
 <div align="center">
