@@ -19,11 +19,29 @@ jobs:
           # Replace timestamps in ALL markdown tags including streak stats
           sed -i "s/v=[0-9]*/v=$TIMESTAMP/g" README.md
 
+      - name: Refresh GitHub Stats SVGs
+        run: |
+          fetch_svg() {
+            local url="$1"
+            local dest="$2"
+            local tmp="${dest}.tmp"
+            if curl -sfL --max-time 30 "$url" -o "$tmp" \
+              && grep -q "<svg" "$tmp" \
+              && ! grep -q "Something went wrong" "$tmp"; then
+              mv "$tmp" "$dest"
+            else
+              rm -f "$tmp"
+            fi
+          }
+
+          fetch_svg "https://github-readme-stats-one-sigma-92.vercel.app/api?username=SubashSK777&show_icons=true&hide_border=true&bg_color=0d1117&title_color=DC143C&icon_color=DC143C&text_color=e6edf3" "Assets/github-stats.svg"
+          fetch_svg "https://github-readme-stats-one-sigma-92.vercel.app/api/top-langs/?username=SubashSK777&layout=compact&hide_border=true&bg_color=0d1117&title_color=DC143C&text_color=e6edf3" "Assets/top-langs.svg"
+
       - name: Commit Changes
         run: |
           git config --global user.name "SubashSK777"
           git config --global user.email "subashsk11831@gmail.com"
-          git add README.md
+          git add README.md Assets/github-stats.svg Assets/top-langs.svg
           
           # Randomize contributions between 1-10 as requested
           ITERATIONS=$(( ( RANDOM % 10 )  + 1 ))

@@ -57,8 +57,8 @@
 <div align="center">
 
   <img src="https://streak-stats.demolab.com?user=SubashSK777&theme=dark&hide_border=true&background=0D1117&ring=DC143C&fire=DC143C&currStreakLabel=DC143C&sideNums=E6EDF3&currStreakNum=FFFFFF" alt="GitHub Streak" />
-  <img src="https://github-readme-stats-one-sigma-92.vercel.app/api?username=SubashSK777&show_icons=true&hide_border=true&bg_color=0d1117&title_color=DC143C&icon_color=DC143C&text_color=e6edf3" alt="Subash's GitHub Stats" />
-  <img src="https://github-readme-stats-one-sigma-92.vercel.app/api/top-langs/?username=SubashSK777&layout=compact&hide_border=true&bg_color=0d1117&title_color=DC143C&text_color=e6edf3" alt="Top Languages" />
+  <img src="Assets/github-stats.svg" alt="Subash's GitHub Stats" />
+  <img src="Assets/top-langs.svg" alt="Top Languages" />
 
 </div>
 
