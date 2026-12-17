@@ -18,6 +18,7 @@
 - 📊 **Daily Grind:** Cleaning CSVs, writing SQL window functions, and building KPI dashboards
 - 🎓 **Education:** B.Tech — VSB College of Engineering Technical Campus (Anna University)
 - 📚 **Currently Sharpening:** Advanced SQL · Power BI & Tableau · Applied Statistics
+- ⏱️ **Side Project:** Creator of **[Pomo Pomo](https://pomo-pomo-app.vercel.app)** — unobtrusive desktop focus timer & streak studio ([GitHub](https://github.com/SubashSK777/Pomo-Pomo))
 - 📌 **Featured Work:** Check out my **Pinned Repositories** below for SQL sales dashboards, customer churn insights & pricing EDA
 
 <br clear="both" />
@@ -77,6 +78,9 @@
 <p align="center">
   <a href="https://subashkumar.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-subashkumar.vercel.app-DC143C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://pomo-pomo-app.vercel.app/">
+    <img src="https://img.shields.io/badge/Pomo_Pomo-pomo--pomo--app.vercel.app-F43F5E?style=for-the-badge&logo=vercel&logoColor=white" alt="Pomo Pomo" />
   </a>
   <a href="https://www.linkedin.com/in/subashsk777/">
     <img src="https://img.shields.io/badge/LinkedIn-Subash_Kumar_K-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
