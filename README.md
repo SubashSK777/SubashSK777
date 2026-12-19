@@ -79,9 +79,6 @@
   <a href="https://subashkumar.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-subashkumar.vercel.app-DC143C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://pomo-pomo-app.vercel.app/">
-    <img src="https://img.shields.io/badge/Pomo_Pomo-pomo--pomo--app.vercel.app-F43F5E?style=for-the-badge&logo=vercel&logoColor=white" alt="Pomo Pomo" />
-  </a>
   <a href="https://www.linkedin.com/in/subashsk777/">
     <img src="https://img.shields.io/badge/LinkedIn-Subash_Kumar_K-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
