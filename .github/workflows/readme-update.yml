@@ -34,8 +34,8 @@ jobs:
             fi
           }
 
-          fetch_svg "https://github-readme-stats-one-sigma-92.vercel.app/api?username=SubashSK777&show_icons=true&hide_border=true&bg_color=111517&title_color=719196&icon_color=719196&text_color=e6edf3" "Assets/github-stats.svg"
-          fetch_svg "https://github-readme-stats-one-sigma-92.vercel.app/api/top-langs/?username=SubashSK777&layout=compact&hide_border=true&bg_color=111517&title_color=719196&text_color=e6edf3" "Assets/top-langs.svg"
+          fetch_svg "https://github-readme-stats-one-sigma-92.vercel.app/api?username=SubashSK777&show_icons=true&hide_border=true&bg_color=0d1117&title_color=DC143C&icon_color=DC143C&text_color=e6edf3" "Assets/github-stats.svg"
+          fetch_svg "https://github-readme-stats-one-sigma-92.vercel.app/api/top-langs/?username=SubashSK777&layout=compact&hide_border=true&bg_color=0d1117&title_color=DC143C&text_color=e6edf3" "Assets/top-langs.svg"
 
       - name: Commit Changes
         run: |

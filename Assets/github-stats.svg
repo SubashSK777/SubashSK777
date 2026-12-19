@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #719196;
+            fill: #DC143C;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -46,18 +46,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #719196;
+      fill: #DC143C;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #719196;
+      stroke: #DC143C;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #719196;
+      stroke: #DC143C;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -111,7 +111,7 @@
           height="99%"
           stroke="#e4e2e2"
           width="466"
-          fill="#111517"
+          fill="#0d1117"
           stroke-opacity="0"
         />
 
